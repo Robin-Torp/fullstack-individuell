@@ -1,0 +1,156 @@
+:root {
+    --bg: #0f1115;
+    --card: #171923;
+    --text: #e8eaf0;
+    --muted: #9aa3b2;
+    --accent: #7aa2ff;
+    --line: #232838;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: ui-sans-serif, system-ui;
+    background: var(--bg);
+    color: var(--text);
+}
+
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+.muted {
+    color: var(--muted);
+    margin: 0;
+}
+
+
+.controls {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    align-items: end;
+    background: var(--card);
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .25);
+}
+
+.controls label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+}
+
+.controls input,
+.controls select {
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    background: #0c0e14;
+    color: var(--text);
+    border-radius: 10px;
+}
+
+.controls .chk {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.status {
+    margin: 12px 0;
+    color: var(--muted);
+    min-height: 22px;
+}
+
+.meta {
+    margin: 8px 0 16px;
+    color: var(--muted);
+}
+
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.table th,
+.table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--line);
+}
+
+.table th {
+    text-align: left;
+    color: var(--muted);
+    font-weight: 600;
+    background: #131624;
+}
+
+.table .sub {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.table .date {
+    white-space: nowrap;
+}
+
+.table .center {
+    text-align: center;
+}
+
+
+.fav {
+    font-size: 18px;
+    line-height: 1;
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: #0c0e14;
+    color: var(--accent);
+    cursor: pointer;
+}
+
+.fav.on {
+    background: #0d1b3d;
+}
+
+
+.foot {
+    color: var(--muted);
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+
+@media (max-width:720px) {
+    .controls {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .table th:nth-child(3),
+    .table td:nth-child(3) {
+        display: none;
+    }
+}

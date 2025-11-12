@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="Sv">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Helgdagar - Holiday Viewer</title>
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <header class="container">
+        <h1>Helgdagar</h1>
+        <p class="muted">Källa: <a href="https://date.nager.at" target="_blank" rel="noreferrer">Nager.Date</a></p>
+    </header>
+
+    <main class="container">
+        <section class="controls" id="controls">
+            <label>
+                Land
+                <select id="country" aria-label="Välj land"></select>
+            </label>
+            <label>
+                År
+                <input id="year" type="number" min="1900" max="2100" />
+            </label>
+            <Label class="chk">
+                <input id="onlyUpcoming" type="checkbox" />
+                Visa endast kommande
+            </Label>
+            <input id="search" type="search" placeholder="Sök Helgdag..." aria-label="Sök" />
+        </section>
+
+        <section class="status" id="status"></section>
+
+        <section class="meta">
+            <span>Antal: <strong id="count">0</strong></span>
+        </section>
+
+        <table id="holidays" class="table">
+            <thead>
+                <tr>
+                    <th>Datum</th>
+                    <th>Helgdag</th>
+                    <th>Typ</th>
+                    <th class="center">Favorit</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </main>
+
+    <footer class="container foot">Byggt med HTML/CSS/TypeScript - Använder sig utav https://date.nager.at/ API
+    </footer>
+
+    <script src="./index.js" type="module"></script>
+</body>
+
+</html>
